@@ -1,6 +1,6 @@
 /* Seule l’application est conservée ici. Pas de téléchargement massif de tuiles. */
 const root=new URL(self.registration.scope);
-const key='gf45-shell-1:'+root.pathname;
+const key='gf45-shell-3:'+root.pathname;
 const page=new URL('index.html',root).href;
 self.addEventListener('install',event=>event.waitUntil((async()=>{
   const response=await fetch(page,{cache:'reload'});
