@@ -1,0 +1,6 @@
+© 2026 GEOFRANCE SIG. Tous droits réservés sur les éléments originaux du logiciel.
+
+La consultation et l’utilisation du site publié sont autorisées. La redistribution, la modification et la réutilisation des éléments originaux du logiciel nécessitent une autorisation préalable, sous réserve des exceptions légales.
+
+Les bibliothèques tierces (Leaflet, Turf, jsPDF) et les données cartographiques restent soumises à leurs licences et conditions respectives. Cette licence ne restreint pas les droits accordés par ces licences.
+Contact : geofrancesig@gmail.com
